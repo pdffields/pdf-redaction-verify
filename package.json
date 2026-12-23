@@ -1,0 +1,29 @@
+{
+  "name": "pdf-redaction-verify",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency Node.js CLI to inspect PDFs for risky redaction artifacts: unapplied /Redact annotations, multiple %%EOF incremental revisions, surviving /Info and XMP metadata, and raw sensitive patterns.",
+  "bin": {
+    "pdf-redaction-verify": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "pdf",
+    "redaction",
+    "privacy",
+    "security",
+    "compliance",
+    "audit",
+    "legal",
+    "cli"
+  ],
+  "author": "PDFFields <ezra@pdffields.com>",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/redact-pdf",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pdffields/pdf-redaction-verify.git"
+  }
+}
